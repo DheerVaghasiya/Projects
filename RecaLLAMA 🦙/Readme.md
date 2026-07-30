@@ -103,25 +103,7 @@ recallama/
 ├── .gitignore             # profile.json and conversations.json are excluded - personal to you
 └── README.md
 ```
-## Example session
 
-```
-You: what is a list comprehension?
-Tutor: A list comprehension is a compact way to build a list in one line...
-
-You: profile
-  1 question(s) tracked so far.
-  Still building: list comprehensions (25/100)
-
-You: what's the difference between a generator expression and a list comprehension
-     in terms of memory, and when would a generator actually cause a bug?
-Tutor: [notices you're now asking a nuanced comparative question, adjusts pace up,
-        moves faster past the basics, focuses on the memory/laziness distinction]
-
-You: profile
-  2 question(s) tracked so far.
-  In progress: list comprehensions (46/100), generators (58/100)
-```
 
 ## Possible next steps
 
@@ -135,4 +117,10 @@ You: profile
 
 Built as part of my 730-day learning project, growing out of the Week 1 exercise from
 Ed Donner's [LLM Engineering course](https://github.com/ed-donner/llm_engineering).
+
+
+## Example session
+https://github.com/user-attachments/assets/3bf9485a-6eab-4c27-af69-5629552a18f0
+
+
 
