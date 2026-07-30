@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
+
+# Your personal learning profile - don't commit this, it's specific to you
+profile.json
+
+# Your saved chat history - also personal, don't commit
+conversations.json
