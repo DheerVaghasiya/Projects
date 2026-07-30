@@ -103,43 +103,6 @@ recallama/
 ├── .gitignore             # profile.json and conversations.json are excluded - personal to you
 └── README.md
 ```
-
-## Setup
-
-**1. Install Ollama** (one-time): https://ollama.com/download
-
-**2. Pull a model** (one-time, per model):
-```bash
-ollama pull llama3.2
-```
-
-**3. Clone this project and install Python dependencies:**
-```bash
-git clone https://github.com/DheerVaghasiya/recallama.git
-cd recallama
-pip install -r requirements.txt
-```
-
-## Usage
-
-### Streamlit app (recommended)
-```bash
-streamlit run app.py
-```
-Opens a chat window in your browser, with your learning profile visible in the sidebar as you go.
-
-Use **➕ New chat** in the sidebar to start a fresh conversation - your past ones stay listed
-below it, click any of them to resume, or the 🗑️ next to it to delete.
-
-### Terminal version
-```bash
-python cli.py
-python cli.py --model qwen2.5:14b   # use a different model
-```
-Type `profile` anytime to see your current strengths/weaknesses, `good`/`bad` to correct the
-tutor's last guess, `new` to start a fresh conversation, `list` to see your saved conversations,
-`load <n>` to resume one by its number, or `exit` to quit.
-
 ## Example session
 
 ```
