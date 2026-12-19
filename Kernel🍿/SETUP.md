@@ -10,6 +10,7 @@ Kernel runs entirely on your own computer through Ollama — no API keys, no bil
 - **~5–10 GB free disk space** per model you pull, and a reasonably modern computer — local models are slower on older hardware
 
 No API keys, no accounts, no `.env` file needed anywhere in this setup.
+NOTE:can be also done on collab
 
 ---
 
