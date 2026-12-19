@@ -57,3 +57,9 @@ kernel/
 - Swap the glossary dictionary for a real RAG pipeline over your own notes.
 - Add a local text-to-speech engine (e.g. `pyttsx3` or a local TTS model) to bring back spoken replies without needing any cloud API.
 - Add a toggle to fall back to a cloud model (GPT/Claude) for questions the local model struggles with, if you're ever comfortable reintroducing an API key.
+
+## Example session
+
+
+https://github.com/user-attachments/assets/58817675-43dc-4f4e-9139-47b38845e6e8
+
