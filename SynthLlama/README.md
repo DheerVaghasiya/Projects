@@ -37,3 +37,12 @@ before running the app. For the more detailed walkthrough (including the HF logi
 - `requirements.txt` - what to install
 - `USAGE.md` - step by step guide + a few things that tripped me up
 - `NOTES.md` - notes on how I actually built this and what each part is doing
+##Example Session
+
+
+https://github.com/user-attachments/assets/c9dc2a48-48d3-4a59-9cda-5b7ceb757199
+
+
+
+
+
