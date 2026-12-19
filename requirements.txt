@@ -1,0 +1,7 @@
+# pip install -r requirements.txt
+gradio
+transformers
+accelerate
+bitsandbytes
+torch
+pandas
