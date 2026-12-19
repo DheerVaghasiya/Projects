@@ -75,7 +75,10 @@ With `(venv)` showing in your prompt:
 ```
 pip install openai gradio
 ```
-
+or if error then 
+```
+python -m pip install openai gradio
+```
 That's the entire dependency list — Kernel doesn't need `anthropic` or `python-dotenv` since there are no cloud keys to load.
 
 ---
