@@ -51,7 +51,8 @@ kernel/
 - Tool-calling reliability depends on which local model you pick — smaller or older models may ignore the tool or format calls incorrectly. `llama3.2` and `qwen2.5` tend to handle it reasonably well; very small or very old models may not.
 - Answer quality is generally lower than frontier cloud models like GPT or Claude, since local open-weight models are smaller.
 
-## Ideas for extending it
+## Ideas for extending it(not enough skilled 😭)
+
 
 - Swap the glossary dictionary for a real RAG pipeline over your own notes.
 - Add a local text-to-speech engine (e.g. `pyttsx3` or a local TTS model) to bring back spoken replies without needing any cloud API.
